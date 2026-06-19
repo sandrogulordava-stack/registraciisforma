@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>სტუდენტის რეგისტრაციის სისტემა</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>სტუდენტის რეგისტრაცია</h1>
+<form id="studentForm" class="form">
+  <input type="text" id="firstName" placeholder="სახელი" required>
+
+  <input type="text" id="lastName" placeholder="გვარი" required>
+
+  <input type="tel" id="phone" placeholder="ტელეფონი" required>
+
+  <input type="email" id="email" placeholder="ელ-ფოსტა" required>
+
+  <select id="city" title="ქალაქი" required>
+    <option value="">აირჩიეთ ქალაქი</option>
+    <option value="თბილისი">თბილისი</option>
+    <option value="ბათუმი">ბათუმი</option>
+    <option value="ქუთაისი">ქუთაისი</option>
+    <option value="რუსთავი">რუსთავი</option>
+  </select>
+
+  <select id="course" title="კურსი" required>
+    <option value="">აირჩიეთ კურსი</option>
+    <option value="HTML & CSS">HTML & CSS</option>
+    <option value="JavaScript">JavaScript</option>
+    <option value="TypeScript">TypeScript</option>
+  </select>
+
+  <button type="submit">
+    რეგისტრაცია
+  </button>
+</form>
+
+
+<h2>რაოდენობა<span id="studentCount">0</span></h2>
+
+    <section id="studentList"></section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
