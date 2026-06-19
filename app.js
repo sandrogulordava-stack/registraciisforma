@@ -1,5 +1,6 @@
-"use strict";
-const students = [];
+import { updateStudentCount } from "./student-count.js";
+import { saveStudents, loadStudents } from "./storage.js";
+const students = loadStudents();
 const form = document.getElementById("studentForm");
 const firstNameInput = document.getElementById("firstName");
 const lastNameInput = document.getElementById("lastName");
@@ -21,6 +22,7 @@ function renderStudents() {
       </div>
     `;
     });
+    updateStudentCount(students.length); // ← count განახლდება ყოველი render-ისას
 }
 form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -39,6 +41,10 @@ form.addEventListener("submit", (event) => {
         course: courseSelect.value,
     };
     students.push(student);
+    saveStudents(students);
     renderStudents();
     form.reset();
 });
+// ← გვერდის ჩატვირთვისას LocalStorage-დან სტუდენტები გამოჩნდება
+renderStudents();
+//# sourceMappingURL=app.js.map

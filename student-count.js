@@ -1,4 +1,5 @@
-const studentcount = document.getElementById("studentCount");
-export function updateStudentCount(studentCount) {
-    studentcount.textContent = String(studentscount);
+export function updateStudentCount(count) {
+    const studentCount = document.getElementById("studentCount");
+    studentCount.textContent = String(count);
 }
+//# sourceMappingURL=student-count.js.map
